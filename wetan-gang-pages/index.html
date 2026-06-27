@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — WETAN GANG</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/icons.css">
+</head>
+<body>
+
+<div class="scene">
+  <div class="phone">
+    <div class="notch"><div class="nc"></div><div class="nd"></div></div>
+    <div class="sbar">
+      <span>9:41</span>
+      <div class="sbar-ic"><i class="ti ti-wifi" aria-hidden="true"></i><i class="ti ti-battery-2" aria-hidden="true"></i></div>
+    </div>
+
+    <div class="screen active" id="screen-home">
+      <div class="topnav">
+        <div style="display:flex;align-items:center;">
+          <div class="logo-box"><i class="ti ti-send" aria-hidden="true"></i></div>
+          <span class="logo-name">WETAN GANG</span>
+        </div>
+        <div class="nav-bell"><i class="ti ti-bell" aria-hidden="true"></i><div class="bdot"></div></div>
+      </div>
+      <div class="cscroll">
+
+        <div class="greet-hero">
+          <div class="gh-top">
+            <div>
+              <div class="gh-name">Halo, Budi 👋</div>
+              <div class="gh-sub">Jumat, 20 Jun 2025 · Pro Plan</div>
+            </div>
+            <div class="av-white">BW</div>
+          </div>
+          <div class="gh-stats">
+            <div class="gh-stat"><div class="ghs-val">1,248</div><div class="ghs-lbl">Kontak</div></div>
+            <div class="gh-stat"><div class="ghs-val">3</div><div class="ghs-lbl">Gmail</div></div>
+            <div class="gh-stat"><div class="ghs-val">14</div><div class="ghs-lbl">Selesai</div></div>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec-hdr"><span class="sec-ttl">Ringkasan hari ini</span></div>
+          <div style="height:8px;"></div>
+          <div class="stats-2col">
+            <div class="stat-tile s1">
+              <div class="tile-ic"><i class="ti ti-speakerphone" aria-hidden="true"></i></div>
+              <div class="tile-val">2</div>
+              <div class="tile-lbl">Campaign berjalan</div>
+            </div>
+            <div class="stat-tile s2">
+              <div class="tile-ic"><i class="ti ti-circle-check" aria-hidden="true"></i></div>
+              <div class="tile-val">612</div>
+              <div class="tile-lbl">Email terkirim</div>
+            </div>
+            <div class="stat-tile s3">
+              <div class="tile-ic"><i class="ti ti-clock" aria-hidden="true"></i></div>
+              <div class="tile-val">220</div>
+              <div class="tile-lbl">Menunggu kirim</div>
+            </div>
+            <div class="stat-tile s4">
+              <div class="tile-ic"><i class="ti ti-mail-check" aria-hidden="true"></i></div>
+              <div class="tile-val">3</div>
+              <div class="tile-lbl">Gmail aktif</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec-hdr"><span class="sec-ttl">Sedang berjalan</span><span class="sec-lnk">Detail</span></div>
+          <div style="height:8px;"></div>
+          <div class="live-card">
+            <div class="live-top">
+              <div class="live-pulse"></div>
+              <div class="live-title">Promo Lebaran 2024</div>
+              <div class="live-eta"><i class="ti ti-clock" style="font-size:10px;vertical-align:-1px" aria-hidden="true"></i> ~18:45</div>
+            </div>
+            <div class="live-stats-row">
+              <div class="live-stat"><div class="ls-val">840</div><div class="ls-lbl">Total</div></div>
+              <div class="live-stat"><div class="ls-val">612</div><div class="ls-lbl">Kirim</div></div>
+              <div class="live-stat"><div class="ls-val">220</div><div class="ls-lbl">Tunggu</div></div>
+              <div class="live-stat"><div class="ls-val">8</div><div class="ls-lbl">Gagal</div></div>
+            </div>
+            <div class="live-progress"><div class="lp-bar" style="width:73%"></div></div>
+            <div class="live-foot">Batch 31/42 · budi@gmail.com · 73% selesai</div>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec-hdr"><span class="sec-ttl">Campaign terbaru</span><span class="sec-lnk">Semua</span></div>
+          <div style="height:8px;"></div>
+          <div class="camp-list">
+            <div class="camp-row">
+              <div class="camp-dot" style="background:var(--blue);"></div>
+              <div class="camp-ic ci-blue"><i class="ti ti-speakerphone" aria-hidden="true"></i></div>
+              <div class="camp-info">
+                <div class="camp-name">Promo Lebaran 2024</div>
+                <div class="camp-meta">840 kontak · 20 email/10 mnt</div>
+                <div class="mini-prog"><div class="mini-bar" style="width:73%;background:var(--blue);"></div></div>
+              </div>
+              <span class="pill p-blue">Sending</span>
+            </div>
+            <div class="camp-row">
+              <div class="camp-dot" style="background:var(--teal);"></div>
+              <div class="camp-ic ci-teal"><i class="ti ti-speakerphone" aria-hidden="true"></i></div>
+              <div class="camp-info">
+                <div class="camp-name">Flash Sale Akhir Bulan</div>
+                <div class="camp-meta">320 kontak · menunggu giliran</div>
+              </div>
+              <span class="pill p-teal">Queued</span>
+            </div>
+            <div class="camp-row">
+              <div class="camp-dot" style="background:var(--green);"></div>
+              <div class="camp-ic ci-purple" style="background:var(--green-lt);color:var(--green);"><i class="ti ti-speakerphone" aria-hidden="true"></i></div>
+              <div class="camp-info">
+                <div class="camp-name">Newsletter Mingguan #12</div>
+                <div class="camp-meta">1,248 kontak · selesai</div>
+              </div>
+              <span class="pill p-green">Selesai</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="plan-strip">
+          <div style="flex:1;">
+            <div class="ps-lbl">Paket aktif</div>
+            <div class="ps-name">Pro Plan</div>
+            <div class="ps-exp">Berakhir 28 Jul 2025</div>
+          </div>
+          <div class="ps-days">
+            <div class="pd-num">19</div>
+            <div class="pd-lbl">hari tersisa</div>
+          </div>
+        </div>
+
+      </div>
+      <div class="bnav">
+        <div class="bni on"><i class="ti ti-layout-dashboard" aria-hidden="true"></i><span>Home</span></div>
+        <div class="bni" onclick="location.href='contacts.html'"><i class="ti ti-users" aria-hidden="true"></i><span>Kontak</span></div>
+        <div class="bni" onclick="location.href='campaign.html'"><i class="ti ti-plus" aria-hidden="true"></i><span>Campaign</span></div>
+        <div class="bni" onclick="location.href='sender.html'"><i class="ti ti-mail" aria-hidden="true"></i><span>Sender</span></div>
+        <div class="bni" onclick="location.href='profile.html'"><i class="ti ti-user" aria-hidden="true"></i><span>Profil</span></div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script src="js/app.js"></script>
+</body>
+</html>
